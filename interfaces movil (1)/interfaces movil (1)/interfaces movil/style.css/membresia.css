@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html, body {
+    height: 100%;
+    background-color: #00182F;
+    font-family: Arial, sans-serif;
+  }
+
+  .container {
+    height: 100dvh;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-bottom: 80px; 
+  }
+
+  .profile-header {
+    background-color: #143259;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    padding-top: 40px;
+    padding-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #777;
+    margin-bottom: 10px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .profile-name {
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+  }
+
+  .membership-section {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 60px 20px 10px; /* Subido para bajarlo visualmente 4cm */
+  }
+
+  .membership-info {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: transparent;
+    color: white;
+    width: 100%;
+    max-width: 350px;
+    margin-bottom: 20px;
+  }
+
+  .membership-info img {
+    width: 35px;
+    height: 35px;
+    margin-right: 15px;
+  }
+
+  .membership-details {
+    display: flex;
+    flex-direction: column;
+    font-size: 13px;
+  }
+
+  .membership-details .plan {
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+  }
+
+  .membership-details .dates {
+    font-size: 12px;
+    color: #aaa;
+  }
+
+  .actions {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    width: 100%;
+    max-width: 350px;
+    margin-top: 100px;
+    margin-bottom: 40px;
+  }
+
+  .action-button {
+    flex: 1;
+    background-color: #1f4870;
+    border-radius: 15px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: white;
+  }
+
+  .action-button img {
+    width: 40px;
+    margin-bottom: 10px;
+  }
+
+  .action-button span {
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+  }
+
+  .cancel-button {
+    width: 90%;
+    max-width: 350px;
+    margin: 0 auto 30px;
+    padding: 15px;
+    background-color: #2a4c88;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  .cancel-button:hover {
+    background-color: #153c88;
+  }
+
+  
+  footer.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #0a1a32;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #ccc;
+    font-size: 12px;
+    text-decoration: none;
+  }
+
+  .nav-item img {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 5px;
+  }
+
+  .nav-item.active {
+    color: white;
+  }
+

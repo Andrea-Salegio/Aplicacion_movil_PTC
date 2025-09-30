@@ -1,0 +1,106 @@
+/* Configuración global: tamaño de caja y fuente */
+* {
+  box-sizing: content-box; /* El padding y borde no afectan el ancho/alto */
+  font-family: 'Segoe UI', sans-serif; /* Fuente para todo el documento */
+}
+
+/* Estilos para el body: fondo, layout flex para centrar verticalmente, espacio y tamaño */
+body {
+  margin: 0;
+  background-color: #00182F;
+  display: flex;
+  justify-content: center; /* centrar horizontalmente */
+  align-items: flex-start; /* quitar el centrado vertical */
+  min-height: 100vh;
+  padding: 40px 20px; /* padding top/bottom y lateral */
+  overflow-y: auto; /* permite scroll vertical */
+}
+
+/* Contenedor principal del formulario: fondo, color texto, padding, tamaño máximo, margen */
+.form-container {
+  background-color: #00182F;
+  color: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+  margin: 20px 0; /* espacio arriba y abajo */
+  box-sizing: border-box;
+}
+
+/* Estilos para el título dentro del contenedor: margen inferior y centrado */
+.form-container h1 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Estilos generales para campos input, select y textarea: tamaño, color, padding y bordes */
+.formulario input,
+.formulario select,
+.formulario textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: #34495e; /* Fondo gris oscuro */
+  color: white;
+  caret-color: white; /* Cursor blanco */
+}
+
+/* Color de texto de los placeholders dentro de inputs y textarea */
+.formulario input::placeholder,
+.formulario textarea::placeholder {
+  color: #cfd8dc;
+}
+
+/* Estilos para el contenedor de checkbox: tamaño de fuente y margen inferior */
+.checkbox-formulario {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* Estilos para las etiquetas dentro de checkbox: display flex y separación */
+.checkbox-formulario label {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  gap: 6px;
+}
+
+/* Estilo para botones: tamaño, color, bordes redondeados y texto */
+.btn {
+  margin-top: 10px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #1952c3; /* Azul oscuro */
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 0.85em;
+  text-align: center;
+  display: block;
+  text-decoration: none;
+}
+
+/* Cambio de color del botón cuando se pasa el cursor */
+.btn:hover {
+  background-color: #1f66e0; /* Azul claro */
+}
+
+/* Ajustes responsive para pantallas pequeñas */
+@media (max-width: 480px) {
+  /* Cambia la alineación del body y reduce padding */
+  body {
+    justify-content: center;
+    padding: 20px;
+  }
+  /* Elimina margen y reduce padding en el contenedor */
+  .form-container {
+    margin-left: 0;
+    padding: 20px;
+  }
+}
+
+

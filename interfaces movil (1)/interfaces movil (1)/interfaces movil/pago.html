@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Formulario de pago</title>
+    <link href="style.css/pago.css" rel="stylesheet" />
+    <link href="../responsive-fixes.css" rel="stylesheet" />
+</head>
+
+<body>
+    <form class="form-container" onsubmit="return validarFormulario()">
+        <h2>Pago</h2>
+        <div class="formulario">
+            <p>1. Método de Pago</p>
+            <div class="logos-tarjetas">
+                <img alt="MasterCard" src="img/Mastercard-logo.png" />
+                <img alt="Visa" src="img/580_visa-removebg-preview.png" />
+                <img alt="PayPal" src="img/Paypal_2014_logo.png" />
+            </div>
+            <input id="titular" placeholder="Nombre del Titular" required="" type="text" pattern="^[A-Za-zÀ-ÿ\s]+$"/>
+            <input id="tarjeta" maxlength="16" placeholder="Número de tarjeta" required="" type="number" />
+            <input id="cvv" maxlength="3" placeholder="CVV" required="" type="number" />
+            <input id="vencimiento" placeholder="Vencimiento (MM/AA)" required type="text" maxlength="5" />
+        </div>
+        <div class="formulario">
+            <p>2. Dirección de cobro</p>
+            <input id="postal" pattern="^[A-Za-z0-9\s\-]{3,10}$" placeholder="Código postal" required=""
+                type="number" />
+            <input id="calle" placeholder="Calle" required="" type="text" />
+            <input id="numero" placeholder="Número de casa o apto" required="" type="number" />
+            <input id="referencia" placeholder="Referencia" type="text" />
+            <input id="colonia" placeholder="Colonia o Residencia" required="" type="text" />
+            <input id="departamento" placeholder="Departamento" required="" type="text" />
+            <input id="municipio" placeholder="Municipio" required="" type="text" />
+        </div>
+        <div class="formulario">
+            <p>3. Período de Pago</p>
+            <select id="periodo" required="">
+                <option value="">Seleccione</option>
+                <option>Mensual</option>
+                <option>Anual</option>
+            </select>
+        </div>
+        <div class="checkbox-formulario">
+            <input id="terms" required="" type="checkbox" />
+            <label for="terms">Leí y acepto los <a href="#">términos de inscripción</a>, las normas y los reglamentos de
+                uso.</label>
+        </div>
+        <button class="btn-submit" type="submit">Pagar</button>
+    </form>
+    <script src="script.js/pago.js"></script>
+    <script defer="True" src="../validation-fixes.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> 
+
+</body>
+
+</html>

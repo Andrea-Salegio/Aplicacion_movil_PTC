@@ -1,0 +1,159 @@
+/* 1. Variables de Color y Acentos */
+:root {
+    --gym-primary-color: #00182F; /* AZUL OSCURO: para el encabezado y las superposiciones de imagen */
+    --exercise-card-bg: #143259; /* AZUL MEDIO OSCURO: para el fondo de las tarjetas de EJERCICIO */
+    --gym-accent-red: #dc3545;
+    --gym-accent-yellow: #ffc107;
+    --gym-accent-green: #28a745;
+    --card-hover-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* 2. Estilos Globales y Encabezado */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #00182F; /* Fondo muy claro del cuerpo */
+}
+
+/* Aplica el color #00182F al encabezado */
+.bg-primary-gym {
+    background-color: var(--gym-primary-color) !important;
+}
+.bg-primary-gym h1, .bg-primary-gym p.lead {
+    color: white;
+}
+
+
+/* --- ESTILOS PARA LAS TARJETAS GRANDES (index.html) --- */
+
+/* Estas tarjetas mantienen el fondo de IMAGEN con superposición #00182F */
+.card-link {
+    text-decoration: none;
+    display: block;
+    height: 100%;
+}
+.card-custom {
+    /* ... (Otros estilos de borde, sombra, transición se mantienen) ... */
+    min-height: 300px; 
+    position: relative; 
+    overflow: hidden;
+    color: white !important; 
+}
+.card-custom:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--card-hover-shadow);
+}
+.card-custom .card-body, .card-custom .card-footer {
+    position: relative;
+    z-index: 2; 
+}
+
+/* IMPLEMENTACIÓN DE IMÁGENES Y DEGRADADO #00182F EN TARJETAS PRINCIPALES */
+/* El linear-gradient usa rgba(0, 24, 47, 0.8), que es el color #00182F con opacidad. */
+.superior-card {
+    background-image: linear-gradient(rgba(0, 24, 47, 0.8), rgba(0, 0, 0, 0.6)), 
+                      url('https://storage.googleapis.com/hatch-staging-assets/image_retrieval/6fe9d020-f5a0-42c2-8094-0690467b57b9.jpg');
+    background-size: cover; background-position: center; border-top: 5px solid var(--gym-accent-red); 
+}
+.inferior-card {
+    background-image: linear-gradient(rgba(0, 24, 47, 0.8), rgba(0, 0, 0, 0.6)), 
+                      url('https://storage.googleapis.com/hatch-staging-assets/image_retrieval/2fe25625-f860-449e-b9b0-95b1119561b3.jpg');
+    background-size: cover; background-position: center; border-top: 5px solid var(--gym-accent-yellow); 
+}
+.completo-card {
+    background-image: linear-gradient(rgba(0, 24, 47, 0.8), rgba(0, 0, 0, 0.6)), 
+                      url('https://storage.googleapis.com/hatch-staging-assets/image_retrieval/b8a24d86-081e-450f-abf3-edfd15b0266e.jpg');
+    background-size: cover; background-position: center; border-top: 5px solid var(--gym-accent-green); 
+}
+
+
+/* --- ESTILOS PARA LAS TARJETAS DE EJERCICIO (tren-superior.html, etc.) --- */
+
+.exercise-card {
+    /* Color de fondo de las tarjetas de EJERCICIO: #143259 */
+    background-color: var(--exercise-card-bg); 
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    overflow: hidden; 
+    /* Forzamos el color del texto a blanco para el contraste */
+    color: white !important; 
+}
+
+.exercise-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.exercise-card .card-img-top {
+    width: 100%;
+    height: 200px; 
+    object-fit: cover; 
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.exercise-card .card-title {
+    color: white !important; /* Título en blanco */
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.exercise-card .card-text {
+    color: #cccccc !important; /* Gris muy claro para el texto de descripción */
+}
+
+.exercise-card .card-footer {
+    /* Color de pie de tarjeta de ejercicio */
+    background-color: #1e416a; 
+    border-top: 1px solid #285080; 
+    padding: 10px 20px;
+}
+
+/* Estilo para el botón "Agregar" */
+.btn-gym-add {
+    background-color: var(--gym-accent-red); /* Usamos el acento rojo para destacar */
+    color: white;
+    border-radius: 5px;
+    padding: 5px 15px;
+    font-size: 0.9em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-gym-add:hover {
+    background-color: #b72b38; /* Rojo más oscuro al pasar el ratón */
+    color: white;
+}
+
+ footer.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #0a1a32;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 10;
+  }
+  
+  .nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #ccc;
+    font-size: 12px;
+    text-decoration: none;
+  }
+  
+  .nav-item img {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 5px;
+  }
+  
+  .nav-item.active {
+    color: white;
+  }

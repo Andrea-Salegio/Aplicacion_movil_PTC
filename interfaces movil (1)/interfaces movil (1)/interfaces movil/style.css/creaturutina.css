@@ -1,0 +1,117 @@
+/* 1. Variables de Color */
+:root {
+    --gym-primary-color: #ffff; /* Azul oscuro */
+    --gym-accent-red: #ffff;
+    --gym-accent-yellow: #ffff;
+    --gym-accent-green: #ffff;
+    --card-hover-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* 2. Estilos Globales y Encabezado */
+body {
+    background-color: #00182F; /* Fondo muy claro para contraste */
+}
+
+/* Aplica el color #00182F al encabezado */
+.bg-primary-gym {
+    background-color: #00182F;
+}
+
+/* El texto principal de los títulos de las tarjetas usa el color #00182F */
+.text-primary-gym {
+    color: var(--gym-primary-color) !important;
+    font-weight: 700;
+}
+
+/* Color para la descripción de la tarjeta */
+.text-secondary-gym {
+    color: #ffff;
+}
+
+/* 3. Estilos de la Tarjeta */
+
+/* Contenedor de enlace: asegura que toda la tarjeta sea clicable */
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    height: 100%;
+}
+
+/* Tarjeta base: Fondo en BLANCO */
+.card-custom {
+    background-color: #143259; /* Fondo BLANCO */
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    border: none;
+}
+
+/* Efecto Hover: la tarjeta se levanta */
+.card-custom:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--card-hover-shadow);
+}
+
+/* Pie de la tarjeta (Ver detalles) */
+.card-footer {
+    background-color: transparent;
+    border-top: 1px solid #ffff;
+    padding: 15px;
+}
+
+/* Aplica el color #00182F al texto de acción */
+.view-details {
+    display: block;
+    font-weight: bold;
+    color: var(--gym-primary-color);
+    transition: color 0.3s;
+    text-transform: uppercase;
+}
+
+/* 4. Colores de Acento por Rutina (Borde superior) */
+
+.superior-card {
+    border-top: 5px solid var(--gym-accent-red); 
+}
+
+.inferior-card {
+    border-top: 5px solid var(--gym-accent-yellow); 
+}
+
+.completo-card {
+    border-top: 5px solid var(--gym-accent-green); 
+}
+
+ footer.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #0a1a32;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 10;
+  }
+  
+  .nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #ccc;
+    font-size: 12px;
+    text-decoration: none;
+  }
+  
+  .nav-item img {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 5px;
+  }
+  
+  .nav-item.active {
+    color: white;
+  }

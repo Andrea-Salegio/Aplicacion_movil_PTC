@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script crossorigin="anonymous" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Registro personal</title>
+    <link href="style.css/registropersonal.css" rel="stylesheet" />
+    <link href="../responsive-fixes.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Formulario principal de registro personal -->
+    <form class="form-container">
+        <!-- Título del formulario -->
+        <h1>Registro Personal</h1>
+        <!-- Grupo de campos de entrada -->
+        <div class="formulario">
+            <!-- Campo para número de DUI -->
+            <p>Numero de DUI</p>
+            <input id="dui" placeholder="DUI" required="" type="text" />
+            <!-- Campo para nombre completo -->
+            <p>Nombre completo</p>
+            <input id="nombre" pattern="^[A-Za-zÀ-ÿ\u00f1\u00d1'’\-\s]{2,}$" placeholder="Nombre" required=""
+                title="Solo letras y espacios (mínimo 2 caracteres)" type="text" />
+            <!-- Selector para género -->
+            <p>Género</p>
+            <select id="genero" required="">
+                <option value="">Seleccione</option>
+                <option>Femenino</option>
+                <option>Masculino</option>
+            </select>
+            <!-- Campo para fecha de nacimiento -->
+            <p>Fecha de nacimiento</p>
+            <input id="nacimiento" placeholder="Nacimiento" required="" type="date" />
+            <!-- Campo para correo electrónico -->
+            <p>Correo</p>
+            <input id="correo" placeholder="Correo" required="" type="text" />
+            <!-- Campo para número de teléfono -->
+            <p>Número de teléfono</p>
+            <input id="telefono" placeholder="Teléfono" required="" type="number" />
+        </div>
+        <!-- Botón para avanzar a la página de planes -->
+        <button type="submit" class="btn">Siguiente</button>
+    </form>
+    <script src="script.js/registropersonal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script defer="True" src="../validation-fixes.js"></script>
+</body>
+
+</html>

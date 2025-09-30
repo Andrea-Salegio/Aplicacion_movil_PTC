@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Recuperar contraseña</title>
+    <link href="style.css/recuperar.css" rel="stylesheet" />
+    <link href="../responsive-fixes.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Círculos decorativos en el fondo -->
+    <div class="circle top-left"></div>
+    <div class="circle bottom-right"></div>
+
+    <!-- Contenedor principal del formulario de recuperación -->
+    <div class="recuperar-container">
+        <div class="logo">
+            <img alt="Logo" src="img/Logo blanco.png" />
+        </div>
+        <h1>¿Olvidaste tu contraseña?</h1>
+
+        <form id="formRecuperar">
+            <input id="correoRecuperar" pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$" placeholder="Correo" required=""
+                title="Ingresa un correo válido (ej. usuario@dominio.com)" type="email" />
+            <small style="color: #a0b3c5;">Ingrese el correo electrónico</small>
+            <button type="submit">Siguiente</button>
+        </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js/recuperar.js" defer></script>
+</body>
+
+</html>

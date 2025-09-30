@@ -1,0 +1,110 @@
+/* === Responsive Enhancements (non-destructive) === */
+:root {
+  --safe-gap: 1rem;
+}
+
+/* Images & embeds scale down */
+img, canvas, iframe, video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make tables scroll on small screens without breaking layout */
+.table-responsive, table {
+  width: 100%;
+}
+@media (max-width: 768px) {
+  .table-responsive, table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    white-space: nowrap;
+  }
+}
+
+/* General containers */
+.container, .wrapper, .content, .section, .main, .page, .card, .panel {
+  max-width: 100%;
+}
+
+/* Grid helpers */
+.row, .grid, [class*="col-"] {
+  box-sizing: border-box;
+}
+@media (max-width: 768px) {
+  .row, .grid {
+    display: grid;
+    grid-template-columns: 1fr !important; /* stack columns */
+    gap: var(--safe-gap);
+  }
+  [class*="col-"] {
+    width: 100% !important;
+    float: none !important;
+  }
+}
+
+/* Forms: inputs full width on narrow screens */
+@media (max-width: 768px) {
+  input[type], select, textarea, button {
+    max-width: 100%;
+    width: 100%;
+  }
+  form .form-group, form .field, .form-row {
+    display: block;
+    width: 100%;
+  }
+}
+
+/* Navigation: better mobile menu alignment */
+@media (max-width: 768px) {
+  nav, .nav, .navbar, #nav, #navbar, .menu, #menu, .mobile-menu, #mobile-menu, .header, .topbar {
+    display: flex !important;
+    flex-wrap: wrap;
+    align-items: center !important;
+    justify-content: center !important;  /* center items */
+    gap: .5rem;
+    width: 100%;
+  }
+  nav ul, .nav ul, .navbar ul, .menu ul, .mobile-menu ul {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding-left: 0;
+    margin: 0;
+  }
+  nav li, .nav li, .navbar li, .menu li, .mobile-menu li {
+    list-style: none;
+    width: 100%;
+    text-align: center;
+  }
+  .hamburger, .menu-toggle, .toggle, .btn-menu {
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+}
+
+/* Typography scales */
+html {
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+@media (max-width: 480px) {
+  h1 { font-size: clamp(1.4rem, 6vw, 2rem); }
+  h2 { font-size: clamp(1.2rem, 5vw, 1.6rem); }
+  h3 { font-size: clamp(1.1rem, 4.5vw, 1.4rem); }
+  p, li, a, input, button { font-size: clamp(0.95rem, 4vw, 1rem); }
+}
+
+/* Ensure no horizontal scroll on mobile */
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Utility to center any mobile-only blocks */
+@media (max-width: 768px) {
+  .center-mobile { display: flex !important; align-items: center !important; justify-content: center !important; }
+}
